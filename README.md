@@ -2,23 +2,24 @@
 
 **Software Student · AI, Security & Web**
 
-소프트웨어학부에서 C와 Python을 공부하고 있습니다. AI 커버 음원이 어떻게 만들어지는지 궁금해 음성 변환 모델을 직접 학습해 봤고, 그 과정에서 음성 사칭과 본인 인증에 관심이 생겼습니다. 요즘은 웹 화면을 만들면서 사용자가 입력한 정보가 서버에서 어떻게 처리되는지도 궁금해졌습니다.
+소프트웨어학부에서 공부하며, 인공지능과 웹 개발, 컴퓨터 시스템이 동작하는 원리에 관심을 가지고 있습니다. 수업에서 배운 내용을 개인 실험과 프로젝트로 확장하며 기초를 쌓고 있습니다.
 
-## 개인 프로젝트
+## Selected projects
 
-### [RVC Voice Conversion Study](https://github.com/seoyeon513/RVC-Voice-Conversion-Study)
-
-음성 샘플 35개를 편집하고 Google Colab에서 Applio로 세 모델을 학습했습니다. 100, 200, 250 epoch 모델의 변환 결과를 직접 듣고, 처음 예상과 달랐던 점과 실험 조건의 차이를 기록했습니다.
-
-[학습부터 추론까지](https://github.com/seoyeon513/RVC-Voice-Conversion-Study/blob/main/notebooks/workflow.md) · [실행 기록](https://github.com/seoyeon513/RVC-Voice-Conversion-Study/blob/main/results/README.md) · [실험 결과 비교](https://github.com/seoyeon513/RVC-Voice-Conversion-Study/blob/main/docs/experiment-log.md)
-
-## 웹시스템설계 수업 실습
-
-| 저장소 | 직접 만든 화면 |
+| Project | Focus |
 |---|---|
-| [HTML & CSS Layout Practice](https://github.com/seoyeon513/Lab3) | 쇼핑몰 화면과 화면 너비에 따라 배치가 달라지는 반응형 페이지 |
-| [Web Systems Design](https://github.com/seoyeon513/Documents-web2026) | 자기소개, 강의 목록, 시간표, 사용자 등록 폼을 연결한 정적 사이트 |
+| [RVC Voice Conversion Study](https://github.com/seoyeon513/RVC-Voice-Conversion-Study) | 개인 프로젝트 · Applio NoUI/RVC 기반 음성 변환 실험 3회, 메타데이터 비교 및 음성 위변조의 보안 관점 |
+| [Web Systems Design](https://github.com/seoyeon513/Documents-web2026) | 수업 실습 · HTML 페이지, 시간표, 탐색 메뉴, 사용자 입력 폼 |
+| [HTML & CSS Layout Practice](https://github.com/seoyeon513/Lab3) | 수업 실습 · CSS 레이아웃과 반응형 웹 화면 구성 |
 
-## 관심 분야
+## Learning
 
-AI 음성 변환 · 웹 및 시스템 보안 · 수학 · UI/UX 디자인
+- C · Python — 프로그래밍 기초와 문제 해결
+- HTML · CSS — 웹 문서 구조와 화면 구성
+- Google Colab · Jupyter Notebook — AI 학습 환경과 실험 기록
+
+## Interests
+
+AI voice conversion · Audio security · System & web security · Mathematics · UI/UX
+
+보안은 앞으로 깊이 공부하고 싶은 분야입니다. 현재까지의 프로젝트와 수업 실습을 구분하여 기록하고, 실제로 확인한 내용과 학습 한계를 함께 정리합니다.
